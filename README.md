@@ -32,7 +32,7 @@ Mobile version
 
 ### Links
 
-- Live Site URL: [GitHub Pages Live URL](https://symphonious-sfogliatella-492aa8.netlify.app/)
+- Live Site URL: [Netlify URL](https://symphonious-sfogliatella-492aa8.netlify.app/)
 
 ## My process
 
